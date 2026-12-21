@@ -24,7 +24,7 @@ The Java pack adds symmetric cat ears to both block models and gives both blocks
 
 | Edition | Status | Versions |
 | --- | --- | --- |
-| Java | Complete | 1.21 through 1.21.11 and 26.1 through 26.3 |
+| Java | Complete | 1.21 through 1.21.11 and 26.1 through 26.4.1 |
 | Bedrock | Planned | Whichever Bedrock release is current when work starts |
 
 Every Java version in the range gets a release zip whose `pack.mcmeta` is pinned to that version's pack format, so the game never warns that the pack is made for another version.

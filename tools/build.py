@@ -45,6 +45,8 @@ PACK_FORMATS = (
     ("26.1.2", 84),
     ("26.2", 88),
     ("26.3", 97),
+    ("26.4", 104),
+    ("26.4.1", 104),
 )
 # 1.21.9 replaced pack_format and supported_formats with min_format and max_format.
 FIRST_MODERN_FORMAT = 69
